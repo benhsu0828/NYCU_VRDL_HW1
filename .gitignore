@@ -1,0 +1,5 @@
+*.tar
+data/
+data_copy/
+checkpoints/
+＊*/data/
